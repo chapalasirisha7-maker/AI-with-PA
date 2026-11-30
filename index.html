@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172554">
+  <title>AI with PA | Voice Personal Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <header class="topbar">
+      <div>
+        <p class="eyebrow">TELUGU + ENGLISH</p>
+        <h1>AI with PA</h1>
+        <p class="subtitle">Your simple voice-first personal assistant</p>
+      </div>
+      <span class="status-dot" aria-label="Ready"></span>
+    </header>
+
+    <section class="hero panel">
+      <div class="hero-copy">
+        <p class="eyebrow">YOUR DAY, ORGANIZED</p>
+        <h2>Speak naturally.<br>Stay on track.</h2>
+        <p>Use your voice to add tasks and reminders. You can also type.</p>
+      </div>
+      <button id="voiceButton" class="voice-button" type="button">
+        <span class="mic-icon" aria-hidden="true">🎙️</span>
+        <span id="voiceButtonText">Start speaking</span>
+      </button>
+      <p id="voiceStatus" class="hint" role="status">Tap the microphone and allow microphone access.</p>
+      <div class="language-row">
+        <label for="languageSelect">Voice language</label>
+        <select id="languageSelect">
+          <option value="te-IN">Telugu</option>
+          <option value="en-IN">English (India)</option>
+        </select>
+      </div>
+    </section>
+
+    <section class="panel add-panel">
+      <h2>Add a task or reminder</h2>
+      <form id="taskForm">
+        <label for="taskInput">What should I remind you?</label>
+        <input id="taskInput" type="text" maxlength="160"
+          placeholder="Example: Call Amma at 6 PM" required>
+        <div class="form-row">
+          <label for="dateInput">Date and time</label>
+          <input id="dateInput" type="datetime-local">
+        </div>
+        <button class="primary-button" type="submit">＋ Add to my list</button>
+      </form>
+      <p class="hint">Tip: You can say “Add task: buy vegetables”.</p>
+    </section>
+
+    <section class="panel task-panel">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">YOUR PLAN</p>
+          <h2>Tasks & reminders</h2>
+        </div>
+        <span id="taskCount" class="count-pill">0 tasks</span>
+      </div>
+      <ul id="taskList" class="task-list" aria-live="polite"></ul>
+      <p id="emptyMessage" class="empty-state">No tasks yet. Add one using your voice or the form.</p>
+      <button id="clearCompleted" class="text-button" type="button">Clear completed</button>
+    </section>
+
+    <section class="panel how-panel">
+      <h2>What you can say</h2>
+      <div class="example-grid">
+        <p>“Add task: pay electricity bill”</p>
+        <p>“Remind me to call Amma”</p>
+        <p>“Show my tasks”</p>
+        <p>“Clear completed tasks”</p>
+      </div>
+      <p class="hint">Voice recognition depends on browser and device support. Tasks are saved on this device.</p>
+    </section>
+
+    <footer>
+      <p>AI with PA · A simple bilingual productivity prototype</p>
+      <p>Privacy: tasks stay in your browser storage. No account or API key needed.</p>
+    </footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+AI with PA - 2 minute demo script
+
+1. Open the app in Chrome.
+2. Say: "Add task: buy vegetables" (if voice works). If voice does not work, type the task.
+3. Select Telugu and show the language selector.
+4. Add another task using the text box, for example "Call Amma".
+5. Tick one task as completed and delete another.
+6. Refresh the page to show that tasks are saved on this device.
+7. Explain: "This is a prototype. Voice support depends on browser permissions. Data stays in local browser storage."
+
+Do not claim that it connects to a real AI model, sends WhatsApp messages, or syncs to the cloud.

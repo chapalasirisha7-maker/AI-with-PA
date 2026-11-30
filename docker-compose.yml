@@ -1,0 +1,7 @@
+services:
+  ai-with-pa:
+    build: .
+    container_name: ai-with-pa
+    ports:
+      - "3000:3000"
+    restart: unless-stopped
